@@ -22,3 +22,7 @@ Token counts and speeds are Strata UI counters for full responses, not counts of
 ## Policy
 
 Generated source is preserved verbatim from the exported responses (surrounding chat text removed). Bugs are intentionally left as generated. PulseMonitor is a front-end demo with simulated metrics, not a hardware collector. More experiments can be added as separate directories.
+
+## Benchmarks — 2026-12-11
+
+- [Qwen4-35B-A3B-Q8 — EvalPlus, 542 tasks](benchmarks/qwen4-q8-2026-12-11/): HumanEval **97.56%**, HumanEval+ **89.63%**, MBPP **94.44%**, MBPP+ **71.69%** pass@1. Local RX 7800 XT 16 GB; operator-reported run with console evidence and methodology. This is a different model/configuration from the November experiments above.
